@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>Polityka prywatności aplikacji Valoria Studio</h1>
-<p class="meta">Obowiązuje od: 23 grudnia 2026 r.</p>
+<p class="meta">Obowiązuje od: 30 grudnia 2026 r.</p>
 
 <h2>1. Kto odpowiada za aplikację</h2>
 <p>Aplikację Valoria Studio („Aplikacja”) tworzy i udostępnia Wolfie Soft („Autor”).
@@ -90,6 +90,10 @@
     <li><strong>Pobieranie modeli rozpoznawania mowy</strong> z serwisu Hugging Face
         (huggingface.co). Serwer widzi standardowe dane połączenia (np. adres IP).
     </li>
+    <li><strong>Pobieranie modelu rozpoznawania pisma odręcznego</strong> z serwerów Google przy
+        pierwszym rozpoznawaniu notatki bocznej, w języku Aplikacji. Samo rozpoznawanie (Google
+        ML Kit) działa na urządzeniu – Twoje pismo nie jest wysyłane.
+    </li>
     <li><strong>Import piosenek ze stron WWW</strong> we wbudowanej przeglądarce – odwiedzane strony
         mogą stosować pliki cookies i własne zasady prywatności.
     </li>
@@ -102,8 +106,8 @@
         href="https://policies.google.com/privacy">Polityka prywatności Google</a>, <a
         href="https://huggingface.co/privacy">Polityka prywatności Hugging Face</a>.</p>
 <p>Wbudowana biblioteka Google ML Kit może przesyłać do Google ograniczone, techniczne dane
-    diagnostyczne o działaniu funkcji rozpoznawania tekstu (bez treści zdjęć i rozpoznanego
-    tekstu).</p>
+    diagnostyczne o działaniu funkcji rozpoznawania tekstu i pisma odręcznego (bez treści zdjęć,
+    pisma i rozpoznanego tekstu).</p>
 
 <h2>6. Płatności i zakupy w aplikacji</h2>
 <p>Opcjonalne zakupy w aplikacji (wersja Premium: subskrypcja miesięczna, roczna lub zakup
@@ -124,7 +128,9 @@
 
 <h2>7. Zgłaszanie opinii i błędów</h2>
 <p>Funkcja „Zgłoś opinię” otwiera Twój program pocztowy z przygotowaną wiadomością. Oprócz wpisanej
-    przez Ciebie treści wiadomość zawiera wersję Androida, model urządzenia i wersję Aplikacji.
+    przez Ciebie treści wiadomość może zawierać – jeśli zgodzisz się dołączyć dane techniczne –
+    wersję Androida, model urządzenia, wersję Aplikacji oraz identyfikator klienta w systemie
+    płatności (anonimowy identyfikator RevenueCat z pkt 6), który pozwala odszukać Twoje zakupy.
     Wiadomość wysyłasz sam – Autor otrzymuje wtedy Twój adres e-mail i treść zgłoszenia.
     Wykorzystuje je wyłącznie do odpowiedzi i rozwiązania problemu (podstawa prawna: prawnie
     uzasadniony interes – art. 6 ust. 1 lit. f RODO) i usuwa je na Twoją prośbę.</p>
